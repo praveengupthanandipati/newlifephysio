@@ -63,10 +63,10 @@ $site = [
         ],
     ],
 
-    // TODO: real profile URLs; empty ones render as "#" and are left out of the schema.
+    // Profile URLs; empty ones are hidden in the footer and left out of the schema.
     'social' => [
-        'facebook'  => '',
-        'instagram' => '',
+        'facebook'  => 'https://www.facebook.com/newlifephysiotherapyclinic',
+        'instagram' => 'https://www.instagram.com/newlifephysiotherapyclinic/',
         'youtube'   => '',
     ],
 
